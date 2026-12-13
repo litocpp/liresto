@@ -18,4 +18,4 @@ link-stdlib = false
 [dependencies]
 rstd-std = { workspace = true, pub = true }
 licrypto.workspace = true
-rstd-nostd = { workspace = true, usage = "link" }
+rstd-nostd = { workspace = true, usage = "link", condition = "!build.link-stdlib" }
