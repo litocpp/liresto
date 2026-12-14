@@ -1,2 +1,9 @@
+<release version="0.1.2" date="2026-12-15">
+  <description>
+    <ul>
+      <li>Link rstd-nostd only when the final target sets link-stdlib to false.</li>
+    </ul>
+  </description>
+</release>
 <release version="0.1.1" date="2026-11-17">
 </release>
